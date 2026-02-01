@@ -1,0 +1,31 @@
+.para {
+    color: red;
+}
+
+#para1 {
+    color: green;
+}
+
+p.para {
+    color: yellow;
+}
+
+p {
+    color: blue;
+}
+
+
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    display: grid;
+    grid-template-columns: 3;
+    gap: 10px;
+}
+
+.box .child{
+    width: 20px;
+    height: 20px;
+    background-color: blue;
+}

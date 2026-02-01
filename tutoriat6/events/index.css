@@ -1,0 +1,65 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #fafafa;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* 2. The Container (The Feed) */
+.card-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;   
+    gap: 20px;             
+    
+    max-width: 470px;     
+    width: 100%;
+    margin: 30px auto;     
+}
+
+.card {
+    width: 100%;   
+    background-color: #ffffff;
+    border: 1px solid #dbdbdb;
+    border-radius: 3px;
+}
+
+.card .title {
+    padding: 10px 15px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+}
+
+.card .title::before {
+    content: '';
+    display: block;
+    width: 32px;
+    height: 32px;
+    background-color: #efefef;
+    border-radius: 50%;
+    margin-right: 10px;
+    border: 1px solid #dbdbdb;
+}
+
+.card > img {
+    width: 100%;
+    height: auto;
+    display: block;
+    aspect-ratio: 1 / 1; 
+    object-fit: cover;
+    background-color: #eee; 
+}
+
+.card .reactions {
+    padding: 10px 15px;
+    display: flex;
+    gap: 15px;
+}
+
+.card .reactions img {
+    width: 24px;
+    cursor: pointer;
+}

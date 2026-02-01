@@ -1,0 +1,82 @@
+/* Asigură că toate fișierele HTML folosesc acest CSS */
+body {
+    font-family: sans-serif;
+    margin: 20px;
+}
+.layout-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+.responsive-container {
+    padding: 15px;
+    background-color: #f0f4c3;
+    border: 2px dashed #9ccc65;
+}
+.responsive-card {
+    margin-top: 15px;
+    padding: 10px;
+    border: 1px solid #8bc34a;
+    background-color: #fff;
+    display: flex; /* Layout implicit orizontal */
+    align-items: center;
+    gap: 10px;
+}
+
+/* Setări de lățime: Main este larg, Sidebar este îngust */
+.main-col {
+    flex-grow: 1;
+    min-width: 60%; 
+}
+.sidebar-col {
+    flex-basis: 300px; /* Forcează o lățime mică pe sidebar */
+    flex-grow: 1;
+}
+
+/* ========================================================= */
+/* 2.1. Definirea Containerului (Părintele) */
+/* ========================================================= */
+
+/* Main și Sidebar trebuie să fie declarate ca fiind containere */
+/*
+.main-col, .sidebar-col {
+    container-type: inline-size; 
+    border-color: #ff9800; /* Schimbă culoarea pentru a arăta că e container 
+}
+*/
+
+/* ========================================================= */
+/* 2.2. Interogarea Containerului (@container) */
+/* ========================================================= */
+
+/* Stiluri aplicate doar cardului DACA containerul lui este <= 450px */
+/*
+@container (max-width: 450px) {
+    .responsive-card {
+        flex-direction: column; /* Trecere la layout vertical 
+        align-items: flex-start;
+        background-color: #ffccbc;
+    }
+    .responsive-card h3 {
+        color: darkred;
+    }
+}
+*/
+
+
+/* ========================================================= */
+/* 2.3. Unități Relative la Container (cqi) */
+/* ========================================================= */
+
+/* Lățimea div-ului interior va fi 50% din LĂȚIMEA CONTAINERULUI PĂRINTE */
+/*
+.proportie-test {
+    width: 50cqi; 
+    background-color: #ffeb3b;
+    padding: 5px;
+    text-align: center;
+    border: 1px solid #fbc02d;
+    font-size: 0.8rem;
+}
+*/

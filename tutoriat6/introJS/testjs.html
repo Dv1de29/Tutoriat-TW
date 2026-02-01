@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learn Basic JavaScript</title>
+  <script src="test.js" defer></script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+      background: #f7f9fc;
+      color: #333;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+    section {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+    button {
+      background-color: #3498db;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background-color: #2980b9;
+    }
+    #output {
+      margin-top: 10px;
+      padding: 10px;
+      background: #eef2f5;
+      border-radius: 8px;
+      min-height: 20px;
+    }
+    code {
+      background: #eef;
+      padding: 2px 5px;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Learn Basic JavaScript 🧠</h1>
+
+  <section>
+    <h2>1. Console Log Example</h2>
+    <p>Click the button to print a message to the browser console.</p>
+    <button onclick="sayHello()">Say Hello</button>
+  </section>
+
+  <section>
+    <h2>2. Variables and DOM Output</h2>
+    <p>This example shows how to use variables and change text on the page.</p>
+    <button onclick="showMessage()">Show Message</button>
+    <div id="output"></div>
+  </section>
+
+  <section>
+    <h2>3. User Input</h2>
+    <p>Type your name and click the button.</p>
+    <input type="text" id="nameInput" placeholder="Enter your name" />
+    <button onclick="greetUser()">Greet Me</button>
+    <div id="greeting"></div>
+  </section>
+
+  <section>
+    <h2>4. Loops and Arrays</h2>
+    <p>Click to show a list of fruits using a loop.</p>
+    <button id="da" onclick="showFruits()">Show Fruits</button>
+    <ul id="fruitList">
+        
+    </ul>
+  </section>
+</body>
+</html>

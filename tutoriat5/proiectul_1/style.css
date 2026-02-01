@@ -1,0 +1,137 @@
+/* Global variables */
+:root {
+    /* Colors: */
+
+    /* Primary */
+    --blue-100: hsl(225, 100%, 94%);
+    --blue-700: hsl(245, 75%, 52%);
+
+    /* Neutral */
+    --blue-50: hsl(225, 100%, 98%);
+    --gray-600: hsl(224, 23%, 55%);
+    --blue-950: hsl(223, 47%, 23%);
+
+    /* Typography: */
+    --font-size: 16px;
+
+    --container-width: 400px;
+    --image-height: 150px;
+    --padding: 30px;
+ }
+/* Font family including */
+ @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+/* Style boilerplate */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Red Hat Display', sans-serif;
+    font-size: var(--font-size);
+}
+/* General styling */
+body {
+    min-height: 100vh;
+    min-width: 100vw;
+    background-color: var(--blue-100);
+    /* For centering the main element */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container {
+    width: var(--container-width);
+    position: relative;
+    padding: var(--padding);
+    padding-top: 0;
+    background-color: var(--blue-50);
+    border-radius: 32px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--padding);
+}
+.hero-image {
+    width: var(--container-width);
+    object-fit: cover;
+    object-position: center;
+}
+.infos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    gap: var(--padding);
+}
+.infos > h1 {
+    font-size: calc(1.5 * var(--font-size));
+    color: var(--blue-950);
+    font-weight: 900;
+}
+.infos > p {
+    color: var(--gray-600);
+    text-align: center;
+}
+.plan {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    width: 80%;
+    padding-bottom: 12px;
+    padding-top: 12px;
+}
+.plan-info {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.plan-info > h2 {
+    color: var(--blue-950);
+    font-weight: 900;
+}
+.plan-info > span {
+    color: var(--gray-600);
+}
+.plan > a {
+    color: var(--blue-700);
+    font-weight: 900;
+    font-size: calc(.85 * var(--font-size));
+}
+.button-proceed {
+    width: 100%;
+    text-align: center;
+    background-color: var(--blue-700);
+    color: white;
+    font-weight: 900;
+    padding: 16px;
+    border-radius: 12px;
+    border: 0;
+    /* 
+    Box-shadow:
+
+    First value is for X offset
+    Second value is for Y offset
+    Third value is for blur
+    Fourth value is for spreading
+    Fifth value is the color of the shadow
+    */
+    box-shadow: 0px 2px 12px 0 var(--blue-700);
+    cursor: pointer;
+    transition: 300ms;
+}
+.button-proceed:hover {
+    background-color: var(--blue-100);
+    color: var(--blue-950);
+    box-shadow: 0px 2px 12px 0 var(--gray-600);
+}
+.button-cancel {
+    border: 0;
+    text-align: center;
+    background-color: transparent;
+    color: var(--gray-600);
+    font-weight: 900;
+    cursor: pointer;
+}

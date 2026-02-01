@@ -1,0 +1,119 @@
+
+:root {
+  /* ==============================
+     🎨 Colors
+     ============================== */
+  --purple-100: hsl(254, 88%, 90%);
+  --purple-500: hsl(256, 67%, 59%);
+  --yellow-100: hsl(31, 66%, 93%);
+  --yellow-500: hsl(39, 100%, 71%);
+  --white: hsl(0, 0%, 100%);
+  --black: hsl(0, 0%, 7%);
+
+  /* ==============================
+     📐 Layout
+     ============================== */
+  --mobile-width: 375px;
+  --desktop-width: 1440px;
+  --max-content-width: 1200px; /* for centering layout */
+  --container-padding: 1.5rem;
+  --border-radius: 1rem;
+
+  /* ==============================
+     ✍️ Typography
+     ============================== */
+  --font-family: "DM Sans", sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+
+  --font-size-body: 18px;
+  --line-height-body: 1.6;
+
+  /* ==============================
+     🧭 Breakpoints
+     ============================== */
+  --breakpoint-sm: 480px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1440px;
+
+  /* ==============================
+     🧩 Utility
+     ============================== */
+  --transition-default: 0.3s ease;
+  --shadow-default: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+*, *::after, *::before {
+   box-sizing: border-box;
+   margin: 0;
+   padding: 0;
+   font-family: var(--font-family);
+}
+
+body {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   min-height: 100vh;
+   background-color: #333;
+}
+
+.container {
+   display: grid;
+   gap: 20px;
+   grid-template-areas: "a b b c"
+                        "a b b c"
+                        "a b b c"
+                        "a d e c"
+                        "f d e c"
+                        "f h j j"
+                        "f h j j";
+   grid-template-rows: repeat(7, 100px);
+   grid-template-columns: repeat(4, 300px);
+}
+
+.box {
+   background-color: red;
+   border-radius: 16px;
+   /* width: 100px;
+   height: 100px; */
+}
+
+.box:nth-child(1) {
+   grid-area: a;
+   background-color: var(--yellow-100);
+}
+.box:nth-child(2) {
+   grid-area: b;
+   background-color: var(--purple-500);
+}
+.box:nth-child(3) {
+   grid-area: c;
+   background-color: var(--purple-100);
+}
+.box:nth-child(4) {
+   grid-area: d;
+   background-color: var(--white);
+}
+.box:nth-child(5) {
+   grid-area: e;
+   background-color: var(--yellow-500);
+}
+.box:nth-child(6) {
+   grid-area: f;
+   background-color: var(--yellow-500);
+}
+.box:nth-child(7) {
+   grid-area: h;
+   background-color: var(--white);
+}
+.box:nth-child(8) {
+   grid-area: j;
+   background-color: var(--purple-500);
+}
+
+img {
+   width: 50%;
+   aspect-ratio: 3 / 2;
+}

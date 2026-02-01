@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sectiunea 1: Media Queries</title>
+    <link rel="stylesheet" href="section1.css">
+</head>
+<body>
+
+    <h1>Secțiunea 1: Demonstrație Media Queries</h1>
+    
+    <section class="mq-breakpoints">
+        <h2>1.1. Puncte de Întrerupere (Breakpoint-uri)</h2>
+        <div class="box mobil">Mobil (max-width: 600px)</div>
+        <div class="box tableta">Tabletă (min-width: 601px și max-width: 1024px)</div>
+        <div class="box desktop">Desktop (min-width: 1025px)</div>
+    </section>
+
+    <section class="mq-combinare">
+        <h2>1.2. Combinarea Interogărilor (AND/OR)</h2>
+        <div class="logica-and">Acest text va fi stilizat doar pe ECRANE MARI AND în modul LANDSCAPE.</div>
+        <div class="logica-or">Acest text va fi stilizat pe ecrane MICI OR la PRINTARE.</div>
+    </section>
+
+    <section class="mq-avansat">
+        <h2>1.3. Proprietăți Avansate</h2>
+        <p class="dark-mode-test">Test Dark Mode: Verificați preferințele sistemului de operare.</p>
+        <div class="animatie-test">
+            <p>Animație test: Schimbați preferința 'Reduce Motion'.</p>
+        </div>
+    </section>
+
+</body>
+</html>

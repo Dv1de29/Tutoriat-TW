@@ -1,0 +1,94 @@
+/* Asigură că toate fișierele HTML folosesc acest CSS */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.container-fluid {
+    padding: 20px;
+}
+.element-min, .element-max {
+    padding: 15px;
+    margin-bottom: 20px;
+    background-color: #b3e5fc;
+    border: 1px solid #03a9f4;
+}
+
+/* ========================================================= */
+/* 3.5. Unitate Viewport Dinamică (dvh) și 3.2. Clamp() */
+/* ========================================================= */
+
+.hero-section {
+    background-color: #4a148c;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px 0;
+    
+    /* Aplicați dvh pentru a testa înălțimea dinamică pe mobil */
+    /* height: 100dvh; */
+}
+
+/* --- 3.2. Clamp() pentru Tipografie Fluidă --- */
+/* Textul va scala între 1.5rem și 3rem, urmând 4vw */
+/*
+.fluid-text {
+    font-size: clamp(1.5rem, 4vw, 3rem); 
+    color: #ffeb3b;
+}
+*/
+
+
+/* ========================================================= */
+/* 3.2. Funcțiile min() și max() */
+/* ========================================================= */
+
+/* --- DEMO min(): Lățime maximă limitată --- */
+
+.element-min {
+    width: min(90%, 1200px);  /* Lățimea e 90% sau maxim 1200px */
+    background-color: #e0f7fa;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* --- DEMO max(): Lățime minimă garantată --- */
+/*
+.element-max {
+    width: max(300px, 50%); /* Lățimea e 50% sau minim 300px 
+    background-color: #fbe9e7;
+    margin-left: auto;
+    margin-right: auto;
+}
+*/
+
+
+/* ========================================================= */
+/* 3.3. CSS Grid Avansat (Auto-fit & Minmax) */
+/* ========================================================= */
+
+.grid-layout {
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+.grid-item {
+    padding: 20px;
+    background-color: #00897b;
+    color: white;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* --- DEMO Grid: Activarea Layout-ului Responsive --- */
+/*
+.grid-layout {
+    display: grid;
+    gap: 15px;
+    /* auto-fit asigură că se rearanjează automat, minmax(250px, 1fr) garantează lățimea 
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+*/

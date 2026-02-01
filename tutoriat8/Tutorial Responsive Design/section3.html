@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sectiunea 3: Design Fluid</title>
+    <link rel="stylesheet" href="section3.css">
+</head>
+<body>
+    
+    <div class="hero-section">
+        <h1 class="fluid-text">Design Fluid: clamp() și 100dvh</h1>
+        <p>Această secțiune ocupă 100dvh (Înălțimea dinamică a viewport-ului).</p>
+    </div>
+
+    <div class="container-fluid">
+        <h2>3.2. Min() și Max()</h2>
+        <p>Redimensionați ecranul pentru a vedea cum funcționează lățimea fluidă.</p>
+        
+        <div class="element-min">
+            <p>Element cu funcția MIN(): Lățimea este limitată la 1200px (chiar dacă ecranul e mai lat).</p>
+        </div>
+
+        <div class="element-max">
+            <p>Element cu funcția MAX(): Lățimea minimă garantată de 300px (chiar dacă 50% ar fi mai puțin).</p>
+        </div>
+    </div>
+    
+    <section class="grid-layout">
+        <h2>3.3. CSS Grid Avansat (Auto-fit & Minmax)</h2>
+        <div class="grid-item">Item 1</div>
+        <div class="grid-item">Item 2</div>
+        <div class="grid-item">Item 3</div>
+        <div class="grid-item">Item 4</div>
+        <div class="grid-item">Item 5</div>
+        <div class="grid-item">Item 6</div>
+    </section>
+
+</body>
+</html>

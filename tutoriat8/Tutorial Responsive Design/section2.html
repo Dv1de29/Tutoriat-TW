@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sectiunea 2: Container Queries</title>
+    <link rel="stylesheet" href="section2.css">
+</head>
+<body>
+
+    <h1>Secțiunea 2: Demonstrație Container Queries</h1>
+
+    <div class="layout-wrapper">
+        
+        <main class="responsive-container main-col">
+            <h2>Container Principal (Larg)</h2>
+            <div class="responsive-card">
+                <h3>Card Standard</h3>
+                <p>Acest card se află într-un container larg. Nu își va schimba layout-ul în coloană.</p>
+                <div class="proportie-test">Lățime bazată pe cqi</div>
+            </div>
+        </main>
+
+        <aside class="responsive-container sidebar-col">
+            <h2>Container Sidebar (Îngust)</h2>
+            <div class="responsive-card">
+                <h3>Card Sidebar</h3>
+                <p>Acest card se află într-un container îngust. Va schimba layout-ul în coloană automat.</p>
+                <div class="proportie-test">Lățime bazată pe cqi</div>
+            </div>
+        </aside>
+    </div>
+    
+    <div class="note-container">
+        <p>Observați cum cardul din sidebar (dreapta) își schimbă stilul în funcție de `@container` chiar dacă întreg ecranul este larg.</p>
+    </div>
+
+</body>
+</html>
